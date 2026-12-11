@@ -1,0 +1,11 @@
+/* Youth-movement visual layer. Colours come from your Tailwind tokens, so your brown palette applies automatically. */
+@keyframes marquee { to { transform: translateX(-50%); } }
+@keyframes spin { to { transform: rotate(360deg); } }
+.marquee-track { display: flex; width: max-content; animation: marquee 30s linear infinite; }
+.spin-slow { animation: spin 20s linear infinite; }
+.hl { background: linear-gradient(transparent 56%, theme('colors.sage') 56%, theme('colors.sage') 94%, transparent 94%); padding: 0 .06em; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.zig { --m: conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) 50% / 28px 100%; -webkit-mask: var(--m); mask: var(--m); }
+.grain { position: relative; }
+.grain::after { content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .22; mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .6 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>"); }
+@media (prefers-reduced-motion: reduce) { .marquee-track, .spin-slow { animation: none; } }
