@@ -95,7 +95,7 @@ export default function Landing() {
             <div className="relative h-[440px] sm:h-[540px] lg:h-[600px]">
               <div aria-hidden="true" className="absolute left-4 top-0 w-24 h-24 rounded-full bg-sage" />
               <div className="group absolute right-0 top-0 w-[62%] aspect-[3/4] rounded-t-full rounded-b-3xl overflow-hidden bg-sage shadow-[8px_8px_0_theme(colors.evergreen)]">
-                <Img data={images.hero} tone="from-lilac/60 via-chiffon to-apricot" className={`w-full h-full ${pic(images.hero)}`} />
+                <Img data={images.hero} tone="from-lilac/60 via-chiffon to-apricot" className={`w-full h-full ${pic(images.hero)}`} priority />
               </div>
               <div className="group absolute left-0 bottom-10 w-[46%] aspect-square rounded-full overflow-hidden bg-sage border-4 border-paper">
                 <Img data={images.mind} tone="from-lilac to-plum/70" className={`w-full h-full ${pic(images.mind)}`} />
